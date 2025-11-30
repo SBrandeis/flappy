@@ -1,0 +1,22 @@
+[package]
+name = "flappy"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+# Used to ease error handling
+anyhow = "1.0.100"
+# For casting structs to &[u8]
+bytemuck = { version = "1.24.0", features = ["derive"] }
+cgmath = "0.18.0"
+# Required to get wgpu logs
+env_logger = "0.11.8"
+image = { version = "0.25.9", default-features = false, features = ["png", "jpeg"] }
+# Basic logger
+log = "0.4.28"
+# Minimal async runtime, used to block on async wgpu functions
+pollster = "0.4.0"
+# WebGPU library
+wgpu = "27.0.1"
+# Window and evenbt loop
+winit = "0.30.12"
